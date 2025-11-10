@@ -1,0 +1,93 @@
+body {
+  font-family: "Poppins", sans-serif;
+  background: #f5f7fa;
+  color: #333;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+}
+
+h1 {
+  background-color: #1976d2;
+  color: white;
+  padding: 1rem;
+  margin: 0;
+  font-size: 1.8rem;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+}
+
+#auth-section,
+#expense-section {
+  margin-top: 2rem;
+  background: white;
+  display: inline-block;
+  padding: 1.5rem 2rem;
+  border-radius: 12px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+}
+
+input {
+  display: block;
+  width: 220px;
+  margin: 10px auto;
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 0.95rem;
+}
+
+button {
+  background-color: #1976d2;
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  margin: 5px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.2s;
+  font-size: 0.95rem;
+}
+
+button:hover {
+  background-color: #145ca8;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+  margin-top: 1rem;
+}
+
+li {
+  background: #e3f2fd;
+  margin: 8px 0;
+  padding: 10px 15px;
+  border-radius: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+li:hover {
+  background: #bbdefb;
+}
+
+li::after {
+  content: "🗑️";
+  font-size: 1rem;
+  margin-left: 10px;
+  opacity: 0.7;
+}
+
+li:hover::after {
+  opacity: 1;
+}
+
+@media (max-width: 500px) {
+  #expense-section,
+  #auth-section {
+    width: 85%;
+  }
+}

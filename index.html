@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="theme-color" content="#1976d2" />
+  <title>Expense Tracker</title>
+
+  <link rel="stylesheet" href="style.css" />
+  <link rel="manifest" href="manifest.json" />
+
+  <script>
+    console.log("Expense Tracker starting — make sure firebaseConfig in script.js is set correctly.");
+  </script>
+</head>
+<body>
+  <h1>💰 Expense Tracker</h1>
+
+  <!-- AUTH SECTION -->
+  <div id="auth-section">
+    <input id="email" placeholder="Email" type="email" />
+    <input id="password" placeholder="Password" type="password" />
+    <button id="signup">Sign Up</button>
+    <button id="login">Login</button>
+    <button id="logout" style="display:none;">Logout</button>
+  </div>
+
+  <!-- EXPENSE SECTION -->
+  <div id="expense-section" style="display:none;">
+    <input id="desc" placeholder="Description" />
+    <input id="amount" placeholder="Amount" type="number" />
+    <button id="addExpense">Add Expense</button>
+
+    <div id="total" style="margin-top:10px;font-weight:bold;"></div>
+    <ul id="expenses"></ul>
+  </div>
+
+  <!-- MAIN SCRIPT -->
+  <script type="module" src="script.js" defer></script>
+</body>
+</html>
